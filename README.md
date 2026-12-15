@@ -25,6 +25,21 @@
 
 ---
 
+---
+
+### 🌐 My Portfolio
+
+Explore my portfolio to see my projects, skills, and experience.
+
+<p align="center">
+  <a href="https://zohreh-portfolio.netlify.app">
+    <strong>✨ View My Portfolio</strong>
+  </a>
+</p>
+
+---
+
+
 ### 🧰 Tech Stack
 
 <div align="center">
